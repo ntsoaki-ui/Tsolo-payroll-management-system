@@ -1,0 +1,50 @@
+[
+  {
+    "emp_id": "E001",
+    "name": "Mpho Thamae",
+    "dept": "IT",
+    "position": "Senior Developer",
+    "basic_salary": 45000.0,
+    "hours": 40.0
+  },
+  {
+    "emp_id": "E002",
+    "name": "Lerato Phakisi",
+    "dept": "HR",
+    "position": "HR Manager",
+    "basic_salary": 38000.0,
+    "hours": 40.0
+  },
+  {
+    "emp_id": "E003",
+    "name": "Thabo Rantsho",
+    "dept": "Finance",
+    "position": "Accountant",
+    "basic_salary": 35000.0,
+    "hours": 40.0
+  },
+  {
+    "emp_id": "E004",
+    "name": "Puseletso Nkoe",
+    "dept": "Marketing",
+    "position": "Marketing Officer",
+    "basic_salary": 32000.0,
+    "hours": 42.0
+  },
+  {
+    "emp_id": "E005",
+    "name": "Kagiso Molefe",
+    "dept": "Sales",
+    "position": "Sales Executive",
+    "basic_salary": 30000.0,
+    "hours": 45.0
+  },
+  {
+    "emp_id": "E006",
+    "name": "Naledi Mokoena",
+    "dept": "Operations",
+    "position": "Operations Manager",
+    "basic_salary": 42000.0,
+    "hours": 38.0
+  }
+]
